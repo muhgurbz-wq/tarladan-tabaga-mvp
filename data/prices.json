@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T21:57:23Z",
+  "generated_at": "2026-12-27T05:54:19Z",
   "pricing_rule": {
     "name": "Tarladan Tabağa YZ Fiyat Politikası",
     "farmer_sets_price": false,
@@ -15,42 +15,42 @@
   },
   "sources": {
     "hks": {
-      "ok": false,
+      "ok": true,
       "name": "T.C. Ticaret Bakanlığı Hal Kayıt Sistemi",
       "url": "https://www.hal.gov.tr/Sayfalar/FiyatDetaylari.aspx",
-      "error": "HTTPSConnectionPool(host='www.hal.gov.tr', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.hal.gov.tr', port=443): Failed to resolve 'www.hal.gov.tr' ([Errno -3] Temporary failure in nam"
+      "data_date": "2026-12-27"
     },
     "tobb": {
-      "ok": true,
+      "ok": false,
       "name": "TOBB Ticaret Borsaları Ürün Fiyat Bilgileri",
       "url": "https://borsa.tobb.org.tr/",
-      "data_date": "2026-11-13"
+      "error": "HTTPSConnectionPool(host='borsa.tobb.org.tr', port=443): Max retries exceeded with url: /fiyat_urun3.php?alt_kod=801&ana_kod=9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='borsa.tobb.org.tr', port=443) at 0x7f836a8f1f40>, 'Connecti"
     }
   },
   "products": {
     "domates": {
-      "official_avg": 58.39,
+      "official_avg": 56.16,
       "unit": "kg",
       "source": "hks",
       "source_name": "Ticaret Bakanlığı HKS",
       "source_product": "DOMATES / DİĞER",
-      "data_date": "2026-12-26"
+      "data_date": "2026-12-27"
     },
     "kapya_biber": {
-      "official_avg": 80.11,
+      "official_avg": 79.03,
       "unit": "kg",
       "source": "hks",
       "source_name": "Ticaret Bakanlığı HKS",
       "source_product": "BİBER SALÇALIK (KAPYA)",
-      "data_date": "2026-12-26"
+      "data_date": "2026-12-27"
     },
     "elma": {
-      "official_avg": 20.18,
+      "official_avg": 18.19,
       "unit": "kg",
       "source": "hks",
       "source_name": "Ticaret Bakanlığı HKS",
       "source_product": "ELMA / DİĞER",
-      "data_date": "2026-12-26"
+      "data_date": "2026-12-27"
     },
     "ceviz": {
       "official_avg": 320.12,
