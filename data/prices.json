@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:17:08Z",
+  "generated_at": "2026-12-29T17:20:31Z",
   "pricing_rule": {
     "name": "Tarladan Tabağa YZ Fiyat Politikası",
     "farmer_sets_price": false,
@@ -24,7 +24,7 @@
       "ok": true,
       "name": "TOBB Ticaret Borsaları Ürün Fiyat Bilgileri",
       "url": "https://borsa.tobb.org.tr/",
-      "data_date": "2026-11-13"
+      "data_date": "2026-12-29"
     }
   },
   "products": {
@@ -53,12 +53,12 @@
       "data_date": "2026-12-29"
     },
     "ceviz": {
-      "official_avg": 320.12,
+      "official_avg": 260.0,
       "unit": "kg",
       "source": "tobb",
       "source_name": "TOBB Ticaret Borsaları",
       "source_product": "CEVİZ KABUKLU",
-      "data_date": "2026-11-13"
+      "data_date": "2026-12-29"
     },
     "bal": {
       "official_avg": null,
