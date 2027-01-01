@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T17:31:17Z",
+  "generated_at": "2027-01-01T23:47:19Z",
   "pricing_rule": {
     "name": "Tarladan Tabağa YZ Fiyat Politikası",
     "farmer_sets_price": false,
@@ -18,7 +18,7 @@
       "ok": false,
       "name": "T.C. Ticaret Bakanlığı Hal Kayıt Sistemi",
       "url": "https://www.hal.gov.tr/Sayfalar/FiyatDetaylari.aspx",
-      "error": "HTTPSConnectionPool(host='www.hal.gov.tr', port=443): Read timed out. (read timeout=45)"
+      "error": "HTTPSConnectionPool(host='www.hal.gov.tr', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.hal.gov.tr', port=443): Failed to resolve 'www.hal.gov.tr' ([Errno -3] Temporary failure in nam"
     },
     "tobb": {
       "ok": false,
